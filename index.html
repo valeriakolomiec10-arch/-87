@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Памятка: Вред электронных сигарет | Сусатская СОШ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #e2e6e9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+        }
+
+        /* Лист для печати — имитация А4 */
+        .print-sheet {
+            max-width: 1100px;
+            width: 100%;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            padding: 15px;
+            border-radius: 4px;
+        }
+
+        /* Сетка: две колонки — две памятки на листе */
+        .two-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 280px;
+            background: #fff;
+            border: 1px solid #ccc;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+
+        /* Лицевая сторона (первая страница памятки) */
+        .front {
+            background: #fef9e8;
+            padding: 18px 16px 22px 16px;
+            border-bottom: 2px solid #ff9800;
+        }
+
+        .back {
+            background: #f0f7ff;
+            padding: 18px 16px 22px 16px;
+        }
+
+        .title-main {
+            font-size: 18px;
+            font-weight: 800;
+            text-align: center;
+            background: #c62828;
+            color: white;
+            padding: 8px 0;
+            letter-spacing: 1px;
+        }
+
+        .sub {
+            text-align: center;
+            font-size: 12px;
+            margin-top: 6px;
+            color: #444;
+            border-top: 1px dashed #bbb;
+            padding-top: 8px;
+        }
+
+        .myth {
+            background: #fff0e0;
+            margin: 14px 0;
+            padding: 8px 12px;
+            border-left: 6px solid #e65100;
+            border-radius: 0 12px 12px 0;
+            font-size: 13px;
+        }
+
+        .myth strong {
+            color: #b71c1c;
+            font-size: 14px;
+        }
+
+        .truth {
+            margin-top: 6px;
+            padding-left: 12px;
+            color: #1f3b4c;
+        }
+
+        .risks {
+            background: #ffebee;
+            padding: 12px;
+            border-radius: 16px;
+            margin: 16px 0 8px;
+            font-size: 13px;
+        }
+
+        .risks p {
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .stats {
+            background: #e3f2fd;
+            padding: 12px;
+            border-radius: 16px;
+            margin: 14px 0;
+            font-size: 13px;
+        }
+
+        .advice-block {
+            margin: 12px 0;
+        }
+
+        .advice-title {
+            font-weight: 800;
+            margin: 10px 0 5px;
+            color: #0b3b5f;
+        }
+
+        .hotline {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            border-radius: 40px;
+            font-weight: bold;
+            margin: 18px 0 10px;
+            font-size: 14px;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 9px;
+            color: #5a5a5a;
+            margin-top: 18px;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+        }
+
+        hr {
+            margin: 12px 0;
+        }
+
+        /* для печати */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .print-sheet {
+                box-shadow: none;
+                padding: 0;
+                margin: 0 auto;
+                max-width: 100%;
+            }
+            .card {
+                border: 1px solid #aaa;
+                box-shadow: none;
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            .two-cards {
+                gap: 12px;
+            }
+            /* обеспечить разрыв страницы между лицевой и оборотной стороной? при двусторонней печати — не нужно */
+            .page-breaker {
+                page-break-before: avoid;
+            }
+            .front, .back {
+                page-break-inside: avoid;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .two-cards {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <asp:HyperLink ID="HyperLink_ID" runat="server" Text="Имя для отображения" NavigateUrl="~/PageLink.aspx"></asp>
+
+<div class="print-sheet">
+    <!-- ДВЕ ОДИНАКОВЫЕ ПАМЯТКИ (ЛИЦЕВАЯ СТОРОНА - ПЕРВАЯ ПОЛОВИНА) -->
+    <div class="two-cards">
+        <!-- ПАМЯТКА 1 (левая) ЛИЦЕВАЯ СТОРОНА -->
+        <div class="card">
+            <div class="front">
+                <div style="font-size: 12px; color:#c62828; font-weight:bold; text-align:center;">МБОУ «Сусатская СОШ» | Индивидуальный проект</div>
+                <div class="title-main">⚠️ ПАМЯТКА ⚠️<br>Электронные сигареты: правда и мифы</div>
+                
+                <div class="myth">
+                    <strong>❌ МИФ 1. «Пар — это просто вода»</strong>
+                    <div class="truth">✅ Правда: аэрозоль содержит <strong>формальдегид, акролеин, тяжёлые металлы</strong> (никель, свинец, хром). Это НЕ водяной пар.</div>
+                </div>
+                <div class="myth">
+                    <strong>❌ МИФ 2. «Вейп полностью безвреден»</strong>
+                    <div class="truth">✅ Правда: даже безникотиновые жидкости при нагреве выделяют токсины. <strong>ВОЗ и Минздрав РФ</strong> заявляют: вейпы НЕ являются безопасными.</div>
+                </div>
+                <div class="myth">
+                    <strong>❌ МИФ 3. «Вейп помогает бросить курить»</strong>
+                    <div class="truth">✅ Правда: только <strong>6%</strong> используют вейп для отказа от сигарет. Остальные приобретают <strong>двойную зависимость</strong>. Эффект «ворот»: подростки чаще переходят на обычные сигареты.</div>
+                </div>
+                <div class="myth">
+                    <strong>❌ МИФ 4. «Нет никотина — нет зависимости»</strong>
+                    <div class="truth">✅ Правда: формируется <strong>психологическая и поведенческая зависимость</strong> (ритуал, привычка держать в руке, «за компанию»).</div>
+                </div>
+                
+                <div class="risks">
+                    <p>⚠️ ПОСЛЕДСТВИЯ ДЛЯ ПОДРОСТКА:</p>
+                    <ul style="margin-left: 20px; line-height: 1.4;">
+                        <li><strong>Мозг</strong> – нарушение памяти, внимания, контроля импульсов (развитие до 25 лет)</li>
+                        <li><strong>Лёгкие</strong> – хроническое воспаление, EVALI, бронхиолит</li>
+                        <li><strong>Сердце и сосуды</strong> – учащённое сердцебиение, спазм сосудов, повышение давления</li>
+                        <li><strong>Иммунитет</strong> – частые простуды, бронхиты, снижение защиты</li>
+                    </ul>
+                </div>
+                <div class="sub">Знание спасает здоровье → переверните памятку</div>
+            </div>
+            <!-- ОБОРОТНАЯ СТОРОНА (второй блок) -->
+            <div class="back">
+                <div style="font-weight:800; font-size:16px; margin-bottom:8px;">📊 РЕЗУЛЬТАТЫ ОПРОСА</div>
+                <div class="stats">
+                    <strong>Сусатская СОШ, 2025 г. (52 учащихся):</strong><br>
+                    • 46% пробовали вейп хотя бы раз (34% однократно, 12% регулярно)<br>
+                    • 55% считают вейп «менее вредным» или «полностью безвредным»<br>
+                    • 68% попробовали из любопытства<br>
+                    • 54% — за компанию / давление сверстников<br>
+                    • Школьные уроки/лекции — <strong>0%</strong> информации о вейпах
+                </div>
+                
+                <div class="advice-block">
+                    <div class="advice-title">✅ ЧТО ДЕЛАТЬ?</div>
+                    <p><strong>Учащимся:</strong><br>
+                    – Не пробуйте «за компанию» — это главный риск<br>
+                    – Развивайте навык отказа: «Мне это неинтересно», «Я забочусь о здоровье»<br>
+                    – Используйте достоверные источники: сайты Минздрава, ВОЗ<br>
+                    – Помните: «менее вредно» ≠ «безопасно»</p>
+                    
+                    <p><strong>Родителям:</strong><br>
+                    – Не запрещайте без объяснений — это провоцирует интерес<br>
+                    – Говорите открыто, приводите конкретные факты (эта памятка поможет)<br>
+                    – Будьте личным примером</p>
+                    
+                    <p><strong>Школе:</strong><br>
+                    – Интерактивные занятия вместо скучных лекций<br>
+                    – Приглашайте врачей и психологов</p>
+                </div>
+                
+                <div class="hotline">
+                    📞 ГОРЯЧАЯ ЛИНИЯ ПОМОЩИ (Минздрав РФ)<br>
+                    8-800-200-0-200<br>
+                    <span style="font-size: 11px;">бесплатно, круглосуточно, анонимно</span>
+                </div>
+                <div class="footer">
+                    Лучший способ защитить себя — даже не начинать.<br>
+                    © Югай Денис, 11 класс, МБОУ «Сусатская СОШ» | Руководитель: Балкова Е.А.<br>
+                    Х. Сусат, 2026 г. | Проект «Электронные сигареты: влияние на здоровье, соц. аспект, профилактика»
+                </div>
+            </div>
+        </div>
+
+        <!-- ПАМЯТКА 2 (правая) ТОЧНО ТАКАЯ ЖЕ (для двух копий на одном листе) -->
+        <div class="card">
+            <div class="front">
+                <div style="font-size: 12px; color:#c62828; font-weight:bold; text-align:center;">МБОУ «Сусатская СОШ» | Индивидуальный проект</div>
+                <div class="title-main">⚠️ ПАМЯТКА ⚠️<br>Электронные сигареты: правда и мифы</div>
+                
+                <div class="myth">
+                    <strong>❌ МИФ 1. «Пар — это просто вода»</strong>
+                    <div class="truth">✅ Правда: аэрозоль содержит <strong>формальдегид, акролеин, тяжёлые металлы</strong> (никель, свинец, хром). Это НЕ водяной пар.</div>
+                </div>
+                <div class="myth">
+                    <strong>❌ МИФ 2. «Вейп полностью безвреден»</strong>
+                    <div class="truth">✅ Правда: даже безникотиновые жидкости при нагреве выделяют токсины. <strong>ВОЗ и Минздрав РФ</strong> заявляют: вейпы НЕ являются безопасными.</div>
+                </div>
+                <div class="myth">
+                    <strong>❌ МИФ 3. «Вейп помогает бросить курить»</strong>
+                    <div class="truth">✅ Правда: только <strong>6%</strong> используют вейп для отказа от сигарет. Остальные приобретают <strong>двойную зависимость</strong>. Эффект «ворот»: подростки чаще переходят на обычные сигареты.</div>
+                </div>
+                <div class="myth">
+                    <strong>❌ МИФ 4. «Нет никотина — нет зависимости»</strong>
+                    <div class="truth">✅ Правда: формируется <strong>психологическая и поведенческая зависимость</strong> (ритуал, привычка держать в руке, «за компанию»).</div>
+                </div>
+                
+                <div class="risks">
+                    <p>⚠️ ПОСЛЕДСТВИЯ ДЛЯ ПОДРОСТКА:</p>
+                    <ul style="margin-left: 20px; line-height: 1.4;">
+                        <li><strong>Мозг</strong> – нарушение памяти, внимания, контроля импульсов (развитие до 25 лет)</li>
+                        <li><strong>Лёгкие</strong> – хроническое воспаление, EVALI, бронхиолит</li>
+                        <li><strong>Сердце и сосуды</strong> – учащённое сердцебиение, спазм сосудов, повышение давления</li>
+                        <li><strong>Иммунитет</strong> – частые простуды, бронхиты, снижение защиты</li>
+                    </ul>
+                </div>
+                <div class="sub">Знание спасает здоровье → переверните памятку</div>
+            </div>
+            <!-- ОБОРОТНАЯ СТОРОНА (второй блок) для правой карточки -->
+            <div class="back">
+                <div style="font-weight:800; font-size:16px; margin-bottom:8px;">📊 РЕЗУЛЬТАТЫ ОПРОСА</div>
+                <div class="stats">
+                    <strong>Сусатская СОШ, 2025 г. (52 учащихся):</strong><br>
+                    • 46% пробовали вейп хотя бы раз (34% однократно, 12% регулярно)<br>
+                    • 55% считают вейп «менее вредным» или «полностью безвредным»<br>
+                    • 68% попробовали из любопытства<br>
+                    • 54% — за компанию / давление сверстников<br>
+                    • Школьные уроки/лекции — <strong>0%</strong> информации о вейпах
+                </div>
+                
+                <div class="advice-block">
+                    <div class="advice-title">✅ ЧТО ДЕЛАТЬ?</div>
+                    <p><strong>Учащимся:</strong><br>
+                    – Не пробуйте «за компанию» — это главный риск<br>
+                    – Развивайте навык отказа: «Мне это неинтересно», «Я забочусь о здоровье»<br>
+                    – Используйте достоверные источники: сайты Минздрава, ВОЗ<br>
+                    – Помните: «менее вредно» ≠ «безопасно»</p>
+                    
+                    <p><strong>Родителям:</strong><br>
+                    – Не запрещайте без объяснений — это провоцирует интерес<br>
+                    – Говорите открыто, приводите конкретные факты (эта памятка поможет)<br>
+                    – Будьте личным примером</p>
+                    
+                    <p><strong>Школе:</strong><br>
+                    – Интерактивные занятия вместо скучных лекций<br>
+                    – Приглашайте врачей и психологов</p>
+                </div>
+                
+                <div class="hotline">
+                    📞 ГОРЯЧАЯ ЛИНИЯ ПОМОЩИ (Минздрав РФ)<br>
+                    8-800-200-0-200<br>
+                    <span style="font-size: 11px;">бесплатно, круглосуточно, анонимно</span>
+                </div>
+                <div class="footer">
+                    Лучший способ защитить себя — даже не начинать.<br>
+                    © Югай Денис, 11 класс, МБОУ «Сусатская СОШ» | Руководитель: Балкова Е.А.<br>
+                    Х. Сусат, 2026 г. | Проект «Электронные сигареты: влияние на здоровье, соц. аспект, профилактика»
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Дополнительная инструкция по печати (на экране, но при печати не мешает) -->
+    <div style="margin-top: 24px; background:#eceff1; padding: 12px; border-radius: 20px; font-size: 13px; text-align: center; font-family: monospace;">
+        🖨️ <strong>Инструкция для печати (распечатается идеально):</strong> Нажмите Ctrl+P (или Cmd+P). <br>
+        ✅ Выберите двустороннюю печать (переворот по длинному краю) → получите двухсторонние памятки А5 (разрежьте пополам).<br>
+        ✅ Если принтер не умеет печатать на обеих сторонах: напечатайте страницу 1 (лицевая сторона), переверните лист вручную и напечатайте обратную сторону.
+    </div>
+</div>
+</body>
+</html>
